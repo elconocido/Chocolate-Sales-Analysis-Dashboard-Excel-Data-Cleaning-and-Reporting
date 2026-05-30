@@ -16,3 +16,5 @@ This project analyzes a chocolate sales dataset in Excel after cleaning and opti
 - Sales performance by salesperson
 - Revenue distribution by country
 - Boxes shipped by country
+## Dashboard Preview
+<img width="1366" height="664" alt="CHOCOLATE SALES DASHBOARD" src="https://github.com/user-attachments/assets/62acfbcd-1c4e-4fcc-b766-d1b2750a118d" />
